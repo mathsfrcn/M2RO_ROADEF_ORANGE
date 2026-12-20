@@ -1,0 +1,14 @@
+# Manipulation de graphes et calcul numérique
+networkx
+numpy
+matplotlib
+pandas
+
+# Modélisation et solveur open-source gratuit (fonctionne dans Docker sous Windows)
+pulp
+highspy
+pyomo
+
+# Pour utiliser CPLEX sur ta machine Linux (décommenter ou installer en local) :
+docplex
+cplex

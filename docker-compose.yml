@@ -1,0 +1,9 @@
+services:
+  dev:
+    build: .
+    image: m2ro-roadef-orange:latest
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    stdin_open: true
+    tty: true
