@@ -2,11 +2,9 @@ import argparse
 import json
 from pathlib import Path
 
-
 def load_json(path: Path) -> dict:
     with path.open("r", encoding="utf-8") as f:
         return json.load(f)
-
 
 def solve(net: dict, tm: dict, scenario: dict) -> dict:
     """
@@ -18,7 +16,6 @@ def solve(net: dict, tm: dict, scenario: dict) -> dict:
     # TODO: remplacer par le modèle d'optimisation (PLNE / heuristique)
     srpaths = []
     return {"srpaths": srpaths}
-
 
 def main() -> None:
     parser = argparse.ArgumentParser(
@@ -53,7 +50,6 @@ def main() -> None:
         json.dump(solution, f, indent=2)
 
     print(f"Solution écrite dans : {args.output}")
-
 
 if __name__ == "__main__":
     main()
